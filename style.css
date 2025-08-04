@@ -1,0 +1,7 @@
+body{
+    background-color: rgb(217, 242, 206);
+    font-family: 'Times New Roman', Times, serif;
+}
+.hidden{
+    display: none;
+}
